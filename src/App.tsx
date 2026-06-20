@@ -1,7 +1,7 @@
 function App() {
   return (
     <>
-      <h1>Hi there</h1>
+      <h1 className="text-3xl">Hi there</h1>
     </>
   );
 }
